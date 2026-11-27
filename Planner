@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Daily Planner</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+            color: #333333;
+            max-width: 700px;
+            margin: 60px auto;
+            padding: 24px;
+            line-height: 1.7;
+        }
+        h1 {
+            color: #333333;
+        }
+        a {
+            color: #B8758A;
+        }
+    </style>
+</head>
+<body>
+    <h1>Personal Daily Planner</h1>
+
+    <p>Personal Daily Planner is a private productivity application designed for personal use by its owner.</p>
+
+    <h2>Application Purpose</h2>
+
+    <p>The application is designed to generate personalized daily schedules and iPhone wallpapers using images selected from the owner's Pinterest board.</p>
+
+    <h2>Pinterest Integration</h2>
+
+    <p>The planned integration uses authorized, read-only access to the owner's Pinterest boards and Pins.</p>
+
+    <p>The application will not publish, modify, or delete Pins, manage advertising campaigns, or provide services to other Pinterest users.</p>
+
+    <h2>Privacy</h2>
+
+    <p>The application is intended for personal use only. Pinterest account data and private board content will not be publicly shared.</p>
+
+    <p><a href="privacy.html">Privacy Policy</a></p>
+</body>
+</html>
